@@ -2,14 +2,14 @@ export const profile = {
   name: "Maanas Tyagi",
   tagline: "AI Engineer. Occasional Researcher.",
   bio: [
-    "I'm an I.T. undergraduate who loves deep learning, and transformers most of all. I built reconciliation automation for Fortune 500 clients at Genpact, and I now work as an AI engineer and consultant at Swayu.",
+    "I'm an information technology undergraduate, captivated by deep learning and by the transformer above all. At Genpact I built reconciliation automation for Fortune 500 clients, and I now work as an AI engineer and consultant at Swayu.",
     "Most of my time goes into LLM applications and agentic systems: RAG pipelines, evaluation harnesses, and multi-agent setups.",
     "Lately I'm pulled toward AI infrastructure and system design, the parts of the stack where the real architectural decisions get made.",
     "I've published a preprint, and I've written another paper on small-model agents that slowly stop following instructions.",
     "100+ merged PRs across open source, including Hugging Face, and a habit of turning odd personal observations into real experiments.",
     "I co-maintain TrenTorch, an open-source deep learning framework where you learn by rebuilding PyTorch from scratch: 750+ stars, 8,000+ users, and 7,000+ unique clones.",
     "I also freelance on the side: AI and automation builds for whoever needs one.",
-    "I want to understand things well enough to rebuild them from scratch, and I don't stop until the proof, the product, or the paycheck says I actually did.",
+    "I hold myself to one standard: to understand a thing so rigorously that I could rebuild it from first principles, and to press on until the proof, the product, or the paycheck bears it out.",
   ],
   email: "maanastyagi2006@gmail.com",
   socials: [
