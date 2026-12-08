@@ -5,6 +5,8 @@ const BIO_LINKS = [
   { text: "TrenTorch", url: "https://github.com/TrenTorch/TrenTorch" },
 ];
 
+const FREELANCE_LINE = "I also freelance on the side";
+
 function renderBio(text) {
   let segments = [{ type: "text", content: text }];
   for (const { text: linkText, url } of BIO_LINKS) {
@@ -35,7 +37,12 @@ export default function Home() {
           <p className="font-mono-tag text-sm text-[var(--accent)]">Hi, I'm Maanas</p>
           <h1 className="text-3xl font-semibold text-[var(--text)] sm:text-4xl">{profile.tagline}</h1>
           {profile.bio.map((para, i) => (
-            <p key={i} className="leading-relaxed text-[var(--text-dim)]">
+            <p
+              key={i}
+              className={`leading-relaxed text-[var(--text-dim)]${
+                para.startsWith(FREELANCE_LINE) ? " italic underline decoration-1 underline-offset-4" : ""
+              }`}
+            >
               {renderBio(para)}
             </p>
           ))}

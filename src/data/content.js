@@ -3,11 +3,11 @@ export const profile = {
   tagline: "AI Engineer. Occasional Researcher.",
   bio: [
     "I'm an I.T. undergraduate who loves deep learning, and transformers most of all. I built reconciliation automation for Fortune 500 clients at Genpact, and I now work as an AI engineer and consultant at Swayu.",
-    "Most of my time goes into LLM applications and agentic systems: RAG pipelines, evaluation harnesses, and multi-agent setups. At Sstudize I built an AI tutor for JEE/NEET students that costs about $1 per student per year to run.",
-    "Lately I'm pulled toward world models and AI infrastructure, the parts of the stack where the real architectural decisions get made.",
-    "I've published a preprint on front-loading bias in LLMs (models write less per point as a reply gets longer), and I have a second paper under review on how small-model agents slowly stop following instructions when the context gets noisy.",
+    "Most of my time goes into LLM applications and agentic systems: RAG pipelines, evaluation harnesses, and multi-agent setups.",
+    "Lately I'm pulled toward AI infrastructure and system design, the parts of the stack where the real architectural decisions get made.",
+    "I've published a preprint, and I've written another paper on small-model agents that slowly stop following instructions.",
     "100+ merged PRs across open source, including Hugging Face, and a habit of turning odd personal observations into real experiments.",
-    "I co-maintain TrenTorch, an open-source deep learning framework where you learn by rebuilding PyTorch from scratch: 750+ stars, 6,000+ users, and 7,000+ unique clones.",
+    "I co-maintain TrenTorch, an open-source deep learning framework where you learn by rebuilding PyTorch from scratch: 750+ stars, 8,000+ users, and 7,000+ unique clones.",
     "I also freelance on the side: AI and automation builds for whoever needs one.",
     "I want to understand things well enough to rebuild them from scratch, and I don't stop until the proof, the product, or the paycheck says I actually did.",
   ],
@@ -37,7 +37,7 @@ export const experience = [
     location: "Remote",
     period: "Aug 2026 – Present",
     bullets: [
-      "Co-maintain the platform (750+ stars, 6,000+ users, 7,000+ unique clones) with 65+ merged PRs across the tren CLI and the TrenTorch-Web browser IDE; own the CLI: test runner, Jupyter integration, benchmarking, Windows compatibility",
+      "Co-maintain the platform (750+ stars, 8,000+ users, 7,000+ unique clones) with 65+ merged PRs across the tren CLI and the TrenTorch-Web browser IDE; own the CLI: test runner, Jupyter integration, benchmarking, Windows compatibility",
       "Authored 25+ curriculum modules: quantization, mixed precision, CUDA kernels, RLHF/DPO/GRPO, deployment, and drift monitoring",
     ],
   },
@@ -104,7 +104,7 @@ export const projects = [
     bullets: [
       "Core engineer on open-source educational deep learning framework inspired by Harvard's TinyTorch — teaches PyTorch internals by having learners rebuild every component (autograd, attention, optimizers, training loop) from scratch in NumPy and Python",
       "Own the tren CLI layer: test runner, student progress tracking, Jupyter server integration, and benchmarking pipeline across the 20-module curriculum",
-      "Reached 750+ stars and 6,000+ users, with 7,000+ unique clones and 50,000+ organic views on X after launch — one of the faster-growing educational ML repos on GitHub",
+      "Reached 750+ stars and 8,000+ users, with 7,000+ unique clones and 50,000+ organic views on X after launch — one of the faster-growing educational ML repos on GitHub",
     ],
   },
   {
